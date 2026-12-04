@@ -1,0 +1,18 @@
+[theme]
+base = "dark"
+primaryColor = "#E50D25"
+backgroundColor = "#202020"
+secondaryBackgroundColor = "#292929"
+textColor = "#FFFFFF"
+font = "sans serif"
+
+[server]
+maxUploadSize = 50
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
