@@ -1,6 +1,6 @@
 # DataLens
 ### Interactive Data Analysis & Machine Learning Platform
-
+https://datalens-by-alankar.streamlit.app
 **Turn raw data into meaningful insights — without writing a single line of code.**
 
 DataLens is an interactive, all-in-one data analysis and machine learning platform built with Python and Streamlit. It allows users to upload datasets, understand their structure, clean and visualize data, build machine learning models, compare performance and generate comprehensive PDF reports — all through a simple, intuitive interface.
