@@ -11,7 +11,7 @@ No coding required. No external APIs. No database.
 
 ## Overview
 
-DataLens brings the complete data analysis workflow into one platform, making data exploration and machine learning more accessible, organized and efficient.
+DataLens brings complete data analysis workflow into one platform, making data exploration and machine learning more accessible, organized and efficient.
 
 From raw CSV and Excel files to trained models and downloadable reports, DataLens provides the tools needed to work with data in a single environment.
 
